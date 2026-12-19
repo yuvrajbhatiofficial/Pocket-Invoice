@@ -1,0 +1,17 @@
+Pocket Invoice license
+
+Copyright (c) 2026 [Your name or business]. All rights reserved.
+
+When you buy Pocket Invoice you may:
+- use it for yourself and your own business, on as many of your own devices as you like
+- host it on your own website for your own use
+- change the code, name, icon and look for your own use
+- use it to make invoices for any number of your clients
+
+You may not:
+- sell, share, give away or re-upload the source files, changed or unchanged, as a product or template
+- offer it to other people as a hosted service or app under any name
+
+The software is provided "as is", without warranty of any kind. You are responsible for checking that your invoices meet the tax and legal rules where you work. The author is not liable for any claim, loss or damage that comes from using it.
+
+Questions about other uses: [your email]
